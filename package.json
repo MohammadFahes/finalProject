@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "dayjs": "^1.11.13",
+    "expo-document-picker": "^13.1.6",
+    "firebase": "^11.10.0"
+  }
+}
